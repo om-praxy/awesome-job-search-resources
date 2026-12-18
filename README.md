@@ -98,6 +98,7 @@ Made by [Praxy](https://praxy.me?utm_source=github&utm_medium=readme&utm_campaig
 - [Galent Chennai hiring guide](https://galentchennainov.vercel.app/) by Product with Sasi. Company directory · Directory.
 - [A handbook on how to get a job for freshers](https://internshala.com/blog/a-handbook-on-how-to-get-a-job-for-freshers/) by internshala.com. Search strategy · Guide / article.
 - [Template](https://www.naukri.com/campus/career-guidance/wp-content/uploads/2026/04/Template.pdf) by naukri.com. Search strategy · PDF / workbook.
+- [Best job sites for freshers in India (2026)](https://openingsfirst.com/guides/best-job-sites-for-freshers-india) by openingsfirst.com. Job sites · Guide / article.
 
 ### Career planning
 
@@ -130,6 +131,7 @@ Made by [Praxy](https://praxy.me?utm_source=github&utm_medium=readme&utm_campaig
 - [How to Write a Job Application Letter (With Examples)](https://www.thebalancemoney.com/how-to-write-a-job-application-letter-2061569) by thebalancemoney.com. Search strategy · Template / worked example.
 - [Sample Letter Requesting Career Advice](https://www.thebalancemoney.com/sample-letter-requesting-career-advice-2063482) by thebalancemoney.com. Search strategy · Template / worked example.
 - [Where Should I Spend My Time As A Job Seeker? · Ep \#15 - Cultivated Culture](https://cultivatedculture.com/where-should-i-spend-my-time-as-a-job-seeker-ep-15/) by cultivatedculture.com. Search strategy · Guide / article.
+- [How to find US jobs that sponsor H-1B visas](https://openingsfirst.com/guides/find-jobs-that-sponsor-h1b-visas) by openingsfirst.com. Visa sponsorship · Guide / article.
 
 ## United Kingdom
 
