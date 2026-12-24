@@ -129,6 +129,7 @@ Made by [Praxy](https://praxy.me?utm_source=github&utm_medium=readme&utm_campaig
 - [Career Guide](https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2026-04/TCS-Career-Guide-3rd-edition.pdf) by students.tippie.uiowa.edu. Search strategy · PDF / workbook.
 - [How to Write a Job Application Letter (With Examples)](https://www.thebalancemoney.com/how-to-write-a-job-application-letter-2061569) by thebalancemoney.com. Search strategy · Template / worked example.
 - [Sample Letter Requesting Career Advice](https://www.thebalancemoney.com/sample-letter-requesting-career-advice-2063482) by thebalancemoney.com. Search strategy · Template / worked example.
+- [Job-search planner](https://secondsummit.ai/tools/job-search-planner/) by Second Summit. Search strategy · Interactive weekly planner.
 - [Where Should I Spend My Time As A Job Seeker? · Ep \#15 - Cultivated Culture](https://cultivatedculture.com/where-should-i-spend-my-time-as-a-job-seeker-ep-15/) by cultivatedculture.com. Search strategy · Guide / article.
 
 ## United Kingdom
