@@ -57,6 +57,7 @@ Made by [Praxy](https://praxy.me?utm_source=github&utm_medium=readme&utm_campaig
 - [How to Job Hunt During the COVID-19 Pandemic · We Work Remotely](https://weworkremotely.com/blog/how-to-job-hunt-and-find-remote-work-during-the-covid-19-pandemic) by weworkremotely.com. Search strategy · Guide / article · Not country-specific.
 - [How to Start Your Remote Job Search · Remote.co](https://remote.co/blog/how-start-remote-job-search) by remote.co. Search strategy · Guide / article · Not country-specific.
 - [How To Use Indeed to Find and Get Matched With the Right Job · Indeed.com](https://www.indeed.com/career-advice/finding-a-job/indeed-tips) by indeed.com. Search strategy · Guide / article · Not country-specific.
+- [Job search Sankey diagram maker](https://johnnyjob.com/job-search-sankey) by JohnnyJob. Search strategy · Web tool · Not country-specific.
 - [Microsoft PowerPoint - Expert Tips for Finding Flexible Jobs.ppt \(Compatibility Mode\)](https://www.flexjobs.com/files/Expert\_Tips\_for\_Finding\_Flexible\_Jobs.pdf) by flexjobs.com. Search strategy · PDF / workbook · Not country-specific.
 - [The Essential Job Search Guide (With Tips, Links and More) · Indeed.com](https://www.indeed.com/career-advice/finding-a-job/the-essential-job-search-guide) by indeed.com. Search strategy · Guide / article · Not country-specific.
 - [We Work Remotely: Advanced Remote Job Search](https://weworkremotely.com/) by weworkremotely.com. Search strategy · Guide / article · Not country-specific.
